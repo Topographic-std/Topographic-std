@@ -10,7 +10,7 @@
 
 ## 🛠️ Skills & Technologies
 
-![Python](https://www.shieldcn.dev/badge/-Python-3776AB.svg?logo=python&variant=branded&size=sm)
+![Python](https://www.shieldcn.dev/badge/-Python-3776AB.svg?logo=python&variant=branded&size=sm) ![Java](https://www.shieldcn.dev/badge/-Java-3776AB.svg?logo=Java&variant=branded&size=sm)
 
 ---
 
